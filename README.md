@@ -55,11 +55,13 @@ Python **3.12 or 3.13** (both tested locally on macOS: 3.12.14 and 3.13). The pi
 ```bash
 git clone https://github.com/Dhamo0085/mlflow_tracking_lab.git
 cd mlflow_tracking_lab
-python3 -m venv .venv
+python3.12 -m venv .venv          # or python3.13
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cd Mlflow_Labs/Lab1
 ```
+
+> **Python version:** these pins need Python 3.12 or 3.13. On macOS, plain `python3` may be Apple's built-in Python 3.9, which cannot install them; after creating the venv, `.venv/bin/python --version` should show 3.12 or 3.13.
 
 ```bash
 python linear_regression.py              # original command, defaults alpha=0.5 l1_ratio=0.5
